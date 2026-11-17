@@ -2,10 +2,11 @@ Hi, I'm Jan Jan Rodelas! I'm a 4th year computer science student at STI College 
 
 ## Technical Skills
 
-- **Languages**: Python, TypeScript, JavaScript
-- **Frameworks & Libraries**: Node.js, Express, React
+- **Languages**: Python, SQL, TypeScript, JavaScript
+- **AI/LLM**: Retrieval-Augmented Generation (RAG), LangChain
+- **Data Analysis**: pandas, NumPy, Matplotlib
 - **Database**: PostgreSQL
-- **Tools & Platforms**: Git, GitHub, Postman, Docker
+- **Tools & Cloud**: Git, GitHub, Docker, AWS
 
 ## Key Project
 
