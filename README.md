@@ -8,9 +8,10 @@ Hi, I'm Jan Jan Rodelas! I'm a 4th year computer science student at STI College 
 - **Database**: PostgreSQL
 - **Tools & Cloud**: Git, GitHub, Docker, AWS
 
-## Key Project
+## Key Projects
 
 - **[AskPG](https://github.com/noobadee/ask-pg)**: PostgreSQL documentation assistant.
+- **[Hrmor](https://github.com/noobadee/hrmor)**: HR policy assistant.
 
 <!--
 **noobadee/noobadee** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
