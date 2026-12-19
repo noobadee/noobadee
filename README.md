@@ -6,7 +6,7 @@ Hi, I'm Jan Jan Rodelas! I'm a 4th year computer science student at STI College 
 - **AI/LLM**: Retrieval-Augmented Generation (RAG), LangChain
 - **Data Analysis**: pandas, NumPy, Matplotlib
 - **Database**: PostgreSQL
-- **Tools & Cloud**: Git, GitHub, Docker, AWS
+- **Tools & Cloud**: Git, GitHub, Docker, AWS (S3, RDS)
 
 ## Key Projects
 
